@@ -1,0 +1,272 @@
+/* ===== GLOBAL STYLE ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #eef2f7;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1, h2, p {
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== DASHBOARD CONTAINER ===== */
+.container {
+  max-width: 950px;
+  margin: 50px auto;
+  padding: 30px 25px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.container h1 {
+  font-size: 26px;
+  color: #2c3e50;
+  margin-bottom: 8px;
+}
+
+.container p {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* ===== DASHBOARD CARDS ===== */
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 22px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card h2 {
+  font-size: 30px;
+  margin: 0;
+  color: #ff8800;
+  font-weight: bold;
+}
+
+.card p {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #777;
+}
+
+/* ===== ACTION BUTTONS ===== */
+.actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.btn {
+  background: #ff9100;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background: #b35f00;
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+/* ===== HEADER ===== */
+header {
+  background: linear-gradient(90deg, #f5870a, #ff7b00);
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  font-size: 26px;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  font-weight: 500;
+  text-decoration: none;
+  margin: 0 10px;
+  transition: color 0.2s, border-bottom 0.2s;
+}
+
+nav a:hover {
+  color: #ffeb3b;
+  border-bottom: 2px solid #ffeb3b;
+}
+
+/* ===== HR SEPARATOR ===== */
+hr {
+  border: none;
+  height: 2px;
+  background: #ff7300;
+  margin: 0;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  background: #f8f9fa;
+  padding: 15px 0;
+  margin-top: 50px;
+  border-top: 1px solid #ddd;
+  color: #555;
+  font-size: 14px;
+}
+
+footer p {
+  margin: 0;
+}
+
+footer p::before {
+  content: "⚽ ";
+  color: #007bff;
+}
+
+/* --- TABEL LIST --- */
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 14px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #ff8c20;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+tr:nth-child(even) {
+  background-color: #f8f8f8;
+}
+
+tr:hover {
+  background-color: #e6f2ff;
+}
+
+table a {
+  text-decoration: none;
+  color: #ff9306;
+  font-weight: 500;
+}
+
+table a:hover {
+  text-decoration: underline;
+  color: #804400;
+}
+
+/* Tombol kecil (untuk edit, delete, dll) */
+.btn {
+  display: inline-block;
+  padding: 6px 10px;
+  margin: 2px;
+  border-radius: 6px;
+  font-size: 13px;
+  color: white;
+  background-color: #ff7b00;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: #b35f00;
+}
+
+.btn-danger {
+  background-color: #e74c3c;
+}
+
+.btn-danger:hover {
+  background-color: #c0392b;
+}
+
+.btn-add {
+  background-color: #28a745;
+  padding: 4px 10px;
+  border-radius: 6px;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  float: right;
+  margin-top: -5px;
+}
+
+.btn-add:hover {
+  background-color: #218838;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  .container {
+    padding: 20px;
+  }
+
+  .card h2 {
+    font-size: 24px;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
