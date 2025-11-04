@@ -12,24 +12,66 @@ $facilities = $editing ? ($field['facilities'] ?? '') : '';
 $image_url = $editing ? ($field['image_url'] ?? '') : '';
 $actionUrl = $editing ? "index.php?route=field&action=edit&id={$id}" : "index.php?route=field&action=create";
 ?>
-<div class="form-container">
-  <h2><?= $editing ? 'Edit' : 'Add' ?> Field</h2>
-  <form method="post" action="<?= $actionUrl ?>">
-      <label>Name:<br><input name="name" value="<?= htmlspecialchars($name) ?>" required></label><br>
-      <label>Type:<br><input name="type" value="<?= htmlspecialchars($type) ?>" required></label><br>
-      <label>Price per hour:<br><input name="price_per_hour" type="number" step="0.01" value="<?= htmlspecialchars($price) ?>" required></label><br>
-      <label>Location:<br><input name="location" value="<?= htmlspecialchars($location) ?>"></label><br>
-      <label>Available:
-          <select name="is_available">
-              <option value="1" <?= $is_available ? 'selected' : '' ?>>Yes</option>
-              <option value="0" <?= !$is_available ? 'selected' : '' ?>>No</option>
-          </select>
-      </label><br>
-      <h4>Detail (optional)</h4>
-      <label>Size:<br><input name="size" value="<?= htmlspecialchars($size) ?>"></label><br>
-      <label>Surface:<br><input name="surface" value="<?= htmlspecialchars($surface) ?>"></label><br>
-      <label>Facilities:<br><textarea name="facilities"><?= htmlspecialchars($facilities) ?></textarea></label><br>
-      <label>Image URL:<br><input name="image_url" value="<?= htmlspecialchars($image_url) ?>"></label><br>
-      <button type="submit">Simpan</button>
+
+<div class="container my-5">
+  <h2 class="fw-bold text-primary mb-4"><?= $editing ? '✏️ Edit Lapangan' : '➕ Tambah Lapangan' ?></h2>
+
+  <form method="post" action="<?= $actionUrl ?>" class="card shadow-sm p-4">
+    <div class="row g-3">
+      <div class="col-md-6">
+        <label class="form-label">Nama Lapangan</label>
+        <input type="text" name="name" class="form-control" value="<?= htmlspecialchars($name) ?>" required>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Tipe</label>
+        <input type="text" name="type" class="form-control" value="<?= htmlspecialchars($type) ?>" required>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Harga per Jam</label>
+        <input type="number" name="price_per_hour" class="form-control" step="0.01" value="<?= htmlspecialchars($price) ?>" required>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Lokasi</label>
+        <input type="text" name="location" class="form-control" value="<?= htmlspecialchars($location) ?>">
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Ketersediaan</label>
+        <select name="is_available" class="form-select">
+          <option value="1" <?= $is_available ? 'selected' : '' ?>>Tersedia</option>
+          <option value="0" <?= !$is_available ? 'selected' : '' ?>>Tidak</option>
+        </select>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Ukuran (Opsional)</label>
+        <input type="text" name="size" class="form-control" value="<?= htmlspecialchars($size) ?>">
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Permukaan (Opsional)</label>
+        <input type="text" name="surface" class="form-control" value="<?= htmlspecialchars($surface) ?>">
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Gambar (URL)</label>
+        <input type="url" name="image_url" class="form-control" value="<?= htmlspecialchars($image_url) ?>">
+      </div>
+
+      <div class="col-12">
+        <label class="form-label">Fasilitas</label>
+        <textarea name="facilities" class="form-control" rows="3"><?= htmlspecialchars($facilities) ?></textarea>
+      </div>
+    </div>
+
+    <div class="text-center mt-4">
+      <button type="submit" class="btn btn-success btn-lg px-4">
+        Simpan
+      </button>
+      <a href="index.php?route=field" class="btn btn-secondary btn-lg px-4 ms-2">Batal</a>
+    </div>
   </form>
 </div>
